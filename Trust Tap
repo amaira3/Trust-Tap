@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Trust Tap</title>
+  <style>
+    body {
+      background-color: #f4f4f8;
+      font-family: 'Segoe UI', sans-serif;
+      color: #101427;
+      text-align: center;
+      padding: 20px;
+    }
+
+    h1 {
+      font-size: 3em;
+      color: #101427;
+      margin-bottom: 30px;
+    }
+
+    .faq-container {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 40px;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .faq-button {
+      background-color: #848eb7;
+      border: none;
+      color: #ffffff;
+      padding: 12px 20px;
+      font-size: 1em;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .faq-button:hover {
+      background-color: #6d76a1;
+    }
+
+    .faq-answer {
+      display: none;
+      margin: 5px 0 20px 0;
+      font-size: 1em;
+      color: #101427;
+    }
+
+    .cappy-section {
+      margin: 40px 0;
+    }
+
+    .cappy-section img {
+      width: 250px;
+      border-radius: 20px;
+    }
+
+    .note-to-parents {
+      background-color: #e6e8f2;
+      padding: 20px;
+      border-radius: 15px;
+      max-width: 700px;
+      margin: 30px auto;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Trust Tap</h1>
+
+  <div class="faq-container">
+    <button class="faq-button" onclick="toggleAnswer(0)">What is AI?</button>
+    <div class="faq-answer">AI stands for Artificial Intelligence – smart machines that can learn and help protect us online.</div>
+
+    <button class="faq-button" onclick="toggleAnswer(1)">What is a digital footprint?</button>
+    <div class="faq-answer">Your digital footprint is the trail of data you leave behind when using the internet.</div>
+
+    <button class="faq-button" onclick="toggleAnswer(2)">How can I stay safe online?</button>
+    <div class="faq-answer">Never share personal information, use strong passwords, and ask a trusted adult if unsure.</div>
+
+    <button class="faq-button" onclick="toggleAnswer(3)">What is cyberbullying?</button>
+    <div class="faq-answer">Cyberbullying is when someone is mean or hurtful using the internet. Always report it.</div>
+
+    <button class="faq-button" onclick="toggleAnswer(4)">What are strong passwords?</button>
+    <div class="faq-answer">Strong passwords have letters, numbers, and symbols, and aren't easy to guess.</div>
+
+    <button class="faq-button" onclick="toggleAnswer(5)">Should I talk to strangers online?</button>
+    <div class="faq-answer">No! It's never safe to talk to strangers online or accept messages from them.</div>
+
+    <button class="faq-button" onclick="toggleAnswer(6)">Can websites track me?</button>
+    <div class="faq-answer">Some websites collect data, so it's best to use kid-safe ones and ask permission first.</div>
+
+    <button class="faq-button" onclick="toggleAnswer(7)">What should I do if I see something scary?</button>
+    <div class="faq-answer">Tell a parent or adult right away. Don’t keep it to yourself.</div>
+
+    <button class="faq-button" onclick="toggleAnswer(8)">What is personal information?</button>
+    <div class="faq-answer">Your name, address, school, phone number – never share these online!</div>
+
+    <button class="faq-button" onclick="toggleAnswer(9)">How does AI help keep kids safe?</button>
+    <div class="faq-answer">AI can block bad websites, detect threats, and help parents protect their kids online.</div>
+  </div>
+
+  <div class="cappy-section">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Capybara_portrait.jpg/800px-Capybara_portrait.jpg" alt="Cappy the Capybara">
+    <h2 style="color:#101427;">Meet Cappy the Capybara!</h2>
+    <p style="max-width: 600px; margin: auto;">Cappy the Capybara is our friendly online safety expert! Cappy shares fun tips to help you stay smart and safe on the internet. Trust Cappy to help you learn, laugh, and protect yourself online!</p>
+  </div>
+
+  <div class="note-to-parents">
+    <h3 style="color:#101427;">Note to Parents</h3>
+    <p style="color:#101427;">
+      Trust Tap is a safe and educational space for children to learn about online safety. With age-appropriate language and fun elements like Cappy the Capybara, this site empowers kids while giving parents peace of mind. All information is designed to protect young users and encourage healthy digital habits.
+    </p>
+  </div>
+
+  <script>
+    function toggleAnswer(index) {
+      const answers = document.querySelectorAll('.faq-answer');
+      const answer = answers[index];
+      answer.style.display = answer.style.display === 'block' ? 'none' : 'block';
+    }
+  </script>
+
+</body>
+</html>
